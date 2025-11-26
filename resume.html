@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Jorethy Otero</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* print adjustments */
+    @media print {
+      body { background: white !important; color: black !important; }
+      .no-print { display: none !important; }
+      .container { box-shadow: none; background: white; }
+    }
+    .resume-main { padding: 28px; max-width: 800px; margin: auto; }
+    .resume-header { display:flex; gap:18px; align-items:center; }
+    .resume-avatar { width:96px; height:96px; border-radius:8px; overflow:hidden; }
+    .resume-avatar img { width:100%; height:100%; object-fit:cover; }
+  </style>
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <div class="no-print" style="text-align:right;padding:14px;">
+    <button onclick="window.print()" class="btn">📄 Print / Save as PDF</button>
+    <a href="index.html" class="btn ghost">← Back</a>
+  </div>
+
+  <main class="resume-main">
+    <header class="resume-header">
+      <div class="resume-avatar"><img src="ME.png" alt="Jorethy"></div>
+      <div>
+        <h1>Jorethy Otero</h1>
+        <div class="muted">2 Hamstead St. Wainuiomata, Lower Hutt, Wellington City</div>
+        <div style="margin-top:6px;"><strong>Email:</strong> jorethyo4@gmail.com · <strong>Phone:</strong> 027 357 3947</div>
+      </div>
+    </header>
+
+    <section style="margin-top:16px;">
+      <h2 class="section-title">Profile</h2>
+      <p>Enthusiastic and adaptable individual with experience in customer service, sales, and digital skills. Skilled in website design using HTML and CSS, digital art, and working under pressure. Strong interpersonal abilities and a keen interest in learning new skills.</p>
+    </section>
+
+    <section style="margin-top:12px;">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="exp-item">
+        <strong>Web Application Developer</strong> — ACLC College of Ormoc<br>
+        <span class="muted">Supervised by: Kenneth Dela Cruz · 2022 - 2023</span>
+        <ul>
+          <li>Developed and enhanced web pages using HTML and CSS; basic Java exposure.</li>
+          <li>Implemented responsive layouts and improved UI elements.</li>
+          <li>Translated design concepts into functional web pages.</li>
+          <li>Created digital assets (banners, icons, UI elements) using Photoshop, Illustrator, Canva.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item" style="margin-top:8px;">
+        <strong>Customer Service Representative</strong> — Bp Connect · 2023 - 2025
+        <ul>
+          <li>Provided customer service and handled transactions efficiently.</li>
+          <li>Assisted customers with inquiries and product recommendations.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item" style="margin-top:8px;">
+        <strong>Sales Assistant</strong> — 2015 - 2022
+        <ul>
+          <li>Prepared and served beverages; maintained store cleanliness and organization.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="margin-top:12px;">
+      <h2 class="section-title">Education</h2>
+      <div class="muted">ACLC College of Ormoc — 2021 - 2023 (College)</div>
+      <div class="muted" style="margin-top:6px;">Senior High School: ACLC College of Ormoc · High School: Margen National High School</div>
+    </section>
+
+    <section style="margin-top:12px;">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-list">
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">Web Design</span>
+        <span class="pill">Digital Art</span>
+        <span class="pill">Customer Service</span>
+        <span class="pill">Sales</span>
+      </div>
+    </section>
+
+    <section style="margin-top:12px;">
+      <h2 class="section-title">Languages</h2>
+      <p>English (Working Proficiency) · Tagalog (Fluent) · Cebuano (Fluent)</p>
+    </section>
+  </main>
+</body>
+</html>
